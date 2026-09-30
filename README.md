@@ -192,7 +192,7 @@ Several of these IPs belong to shared hosting (Cloudflare ranges), so blocking b
 - **Cloud networking has its own gotchas.** Private vs. public IPs, Elastic IPs, and a server reaching itself through its own public address all tripped me up and are all common in real deployments.
 
 ## Cleanup
-The instance, extra network interface, and Elastic IP get torn down when the lab is done, and the Marketplace subscription is cancelled before the free trial ends.
+The instance, extra network interface, and Elastic IP get torn down when the lab is done, which stops the storage and public-IPv4 charges. I keep the Marketplace subscription active so I can relaunch from the AMI later; the software cost is $0, so an idle subscription bills nothing.
 
 ---
 *Screenshots have IP addresses, account IDs, and network IDs removed.*
