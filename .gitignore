@@ -1,0 +1,7 @@
+# Never commit keys or captures
+*.pem
+*.key
+*.pcap
+*.pcapng
+*.zip
+.DS_Store
