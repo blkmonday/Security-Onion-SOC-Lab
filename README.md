@@ -2,7 +2,7 @@
 
 I deployed Security Onion on AWS, fed it a real malware infection capture, and worked the case like a SOC analyst: triaging alerts, correlating logs, and writing an incident report. This repo documents the build, the problems I ran into, and the investigation.
 
-**Tools:** Security Onion 2.4, Suricata, Zeek, AWS EC2, tcpdump, strings
+**Tools:** Security Onion 3.3, Suricata, Zeek, AWS EC2, tcpdump, strings
 
 ## Contents
 - [Architecture](#architecture)
